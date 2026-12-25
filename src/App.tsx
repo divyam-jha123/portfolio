@@ -4,14 +4,13 @@ import { ThemeToggle } from './components/ThemeToggle';
 import { Dock } from './components/Dock';
 import { SideNav } from './components/SideNav';
 import { HeroSection } from './components/HeroSection';
-import { NowSection } from './components/NowSection';
 import { ProductSection } from './components/ProductSection';
 import { ProjectSection } from './components/ProjectSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { EducationSection } from './components/EducationSection';
 import { TechStackSection } from './components/TechStackSection';
 
-import { BlogSection } from './components/BlogSection';
+import { BlogSection, JournalSeries } from './components/BlogSection';
 import { AboutSection } from './components/AboutSection';
 import { BeyondCodeSection } from './components/BeyondCodeSection';
 import { ContactSection } from './components/ContactSection';
@@ -31,7 +30,6 @@ function Portfolio() {
       <ExperienceSection />
       <EducationSection />
       <TechStackSection />
-      <NowSection />
       <BlogSection />
       <AboutSection />
       <BeyondCodeSection />
@@ -95,6 +93,7 @@ function App() {
         )}
       </main>
       {isHome && <SideNav />}
+      <JournalSeries />
       <Dock />
     </MotionConfig>
   );

@@ -1,5 +1,28 @@
 import { motion } from 'framer-motion';
-import { writings } from '../data';
+import { Pencil } from 'lucide-react';
+import { seriesRoutes, writings } from '../data';
+import { Link } from '../router';
+
+const journalSeries = seriesRoutes.filter((series) => series.label);
+
+/** Fixed to the corner so it stays reachable while the page scrolls. */
+export function JournalSeries() {
+  if (journalSeries.length === 0) return null;
+
+  return (
+    <ul className="journal-series">
+      {journalSeries.map((series) => (
+        <li key={series.slug}>
+          <Link to={`/writing/${series.slug}`} className="journal-chip">
+            <Pencil size={16} aria-hidden="true" />
+            <span>{series.label}</span>
+            <span className="journal-chip-dot" aria-hidden="true" />
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export function BlogSection() {
   return (
