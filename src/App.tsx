@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect } from 'react';
 import { MotionConfig } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 import { ThemeToggle } from './components/ThemeToggle';
 import { Dock } from './components/Dock';
 import { SideNav } from './components/SideNav';
@@ -95,6 +96,7 @@ function App() {
       {isHome && <SideNav />}
       <JournalSeries />
       <Dock />
+      <Analytics />
     </MotionConfig>
   );
 }
