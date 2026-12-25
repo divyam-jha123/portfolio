@@ -340,7 +340,15 @@ export const writingRoutes: { slug: string; postId: string }[] = [
 ];
 
 /** URL slug -> Blogify series slug. `/writing/<slug>/<n>` deep-links to part n.
- *  The eyebrow is what the series is *for*, since the API only carries a title. */
-export const seriesRoutes: { slug: string; seriesSlug: string; eyebrow: string }[] = [
+ *  The eyebrow is what the series is *for*, since the API only carries a title.
+ *  `label` is set for series that open from Writings. Vorkium stays on its
+ *  product card. Add another labelled row when the next series is ready. */
+export const seriesRoutes: {
+  slug: string;
+  seriesSlug: string;
+  eyebrow: string;
+  label?: string;
+}[] = [
   { slug: "building-vorkium", seriesSlug: "building-vorkium", eyebrow: "Build log" },
+  { slug: "life", seriesSlug: "life", eyebrow: "Journal", label: "My Journal" },
 ];

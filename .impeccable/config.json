@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-25T13:29:53.958Z",
+        "reason": "Existing portfolio type system. Inter is already the site face in src/index.css; this edit does not introduce it."
+      },
+      {
+        "rule": "layout-transition",
+        "value": "*",
+        "files": [
+          "src/index.css"
+        ],
+        "createdAt": "2026-12-25T13:29:53.989Z",
+        "reason": "Pre-existing max-height expanders in .content and .tech-expand-grid. This edit does not add layout-property animation."
+      }
+    ]
+  }
+}

@@ -11,7 +11,7 @@ import { ExperienceSection } from './components/ExperienceSection';
 import { EducationSection } from './components/EducationSection';
 import { TechStackSection } from './components/TechStackSection';
 
-import { BlogSection } from './components/BlogSection';
+import { BlogSection, JournalSeries } from './components/BlogSection';
 import { AboutSection } from './components/AboutSection';
 import { BeyondCodeSection } from './components/BeyondCodeSection';
 import { ContactSection } from './components/ContactSection';
@@ -95,6 +95,7 @@ function App() {
         )}
       </main>
       {isHome && <SideNav />}
+      <JournalSeries />
       <Dock />
     </MotionConfig>
   );
